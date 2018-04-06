@@ -10,6 +10,8 @@ The properties toolbar is configured contextually, depending on which objects ar
 ## ActionsController
 `ActionsController` is a `UITableViewController` which controls the options available in the actions menu, which can be launched from the main toolbar in `ViewController`.
 
+It is from the actions menu that various options and algorithms within the `Graph` can be accessed. Once an action is selected, a reference to the `Graph` inside the `ActionsController` is used to call the corresponding method.
+
 ## Graph
 A `UIScrollView` that contains `Node`s and `Edge`s and is responsible for containing the graph/network algorithms.
 
@@ -23,7 +25,7 @@ When added to a `Graph`, a `Node` will automatically be assigned a color from a 
 ## Edge
 A `UIView` depecting a graph edge. An `Edge` is drawn between two adjacent `Node`s, which are referenced by its `startNode` and `endNode` properties.
 
-An `Edge` automatically takes on the color of its `startNode` when the Graph it is a member of is set to show directed edges. Otherwise, it is grey.
+An `Edge` automatically takes on the color of its `startNode` when the Graph it is a member of is set to show directed edges. Otherwise, it is grey. When an `Edge` draws itself, it checks its reference to the `Graph` to see whether `isDirected` is `true` or `false`.
 
 ## Path
 The `Path` class is used to represent a path in the `Graph`, consisting of both `Nodes` and `Edge`s, which are separated into their respective `Array`s.

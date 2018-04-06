@@ -3,6 +3,8 @@
 ## Graph
 A `UIScrollView` that contains `Node`s and `Edge`s and is responsible for containing the graph/network algorithms.
 
+The behavior of the `Graph` is altered via its `mode` property. Behaviors include node selection, node creation, edge creation, and view-only.
+
 ## Node
 A `UIView` depicting a graph node and containing relevant data, such as `Edges` and a `UILabel`.
 

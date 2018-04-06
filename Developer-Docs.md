@@ -1,3 +1,6 @@
+## AppDelegate
+No additional functionality was added to this `UIResponder` whose only function is to launch the app.
+
 ## ViewController
 `ViewController` serves as the main view controller for 7 Bridges, containing a `Graph` and two `UIToolbar`s, one at the top (the main toolbar) and one at the bottom (the properties toolbar).
 

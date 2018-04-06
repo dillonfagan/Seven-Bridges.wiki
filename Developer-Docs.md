@@ -1,4 +1,13 @@
-# Classes
+# Classes & Extensions
+
+## ViewController
+`ViewController` serves as the main view controller for 7 Bridges, containing a `Graph` and two `UIToolbar`s, one at the top (the main toolbar) and one at the bottom (the properties toolbar).
+
+### Main Toolbar
+The main toolbar contains buttons for clearing the `Graph` and choosing three of its modes: `select`, `nodes`, and `edges`. The final button in the toolbar opens the actions menu.
+
+### Properties Toolbar
+The properties toolbar is configured contextually, depending on which objects are selected. When no objects in the `Graph` are selected, the toolbar remains blank and all of its buttons are disabled. When a `Node` is selected, the "trash" button becomes enabled and tapping on it will delete all selected `Node`s. When two adjacent `Node`s are selected, `Edge` properties become visible in the toolbar, including the ability to remove the `Edge` between the `Node`s or to change its weight.
 
 ## Graph
 A `UIScrollView` that contains `Node`s and `Edge`s and is responsible for containing the graph/network algorithms.
@@ -24,3 +33,6 @@ When adding a `Node` to a `Path`, the corresponding `Edge` between a given pair 
 
 ## Announcement
 The `Announcement` class simply serves as a more convenient way of evoking a modal dialogue. It currently supports general notifications and prompts.
+
+## UILabel+Extension
+`UILabel` has been extended to include a handy method for updating its text with a fading transition.

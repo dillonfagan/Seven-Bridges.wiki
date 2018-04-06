@@ -1,6 +1,6 @@
 ## Exploring the user interface
 
-### Intro
+### Introduction
 When first launching 7 Bridges, the user is greeted with a blank canvas (where the graph will be drawn), a toolbar at the top (the main toolbar), and a toolbar at the bottom (the properties toolbar).
 
 #### Main Toolbar

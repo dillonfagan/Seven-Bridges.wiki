@@ -1,4 +1,4 @@
-# App Structure
+# Classes
 
 ## Graph
 A `UIScrollView` that contains `Node`s and `Edge`s and is responsible for containing the graph/network algorithms.
@@ -21,3 +21,6 @@ The `Path` class is used to represent a path in the `Graph`, consisting of both 
 When adding a `Node` to a `Path`, the corresponding `Edge` between a given pair of `Node`s will automatically be added to the `Path` as well. Adding an `Edge` to the `Path` will also add its two `Node`s, but this behavior can be disabled.
 
 `Path`s also have a helpful `outline` method which will highlight its `Node`s and `Edge`s sequentially or all at once, depending on the parameters supplied. The `outline` method is run asynchronously in the main thread.
+
+## Announcement
+The `Announcement` class simply serves as a more convenient way of evoking a modal dialogue. It currently supports general notifications and prompts.

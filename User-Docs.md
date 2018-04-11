@@ -6,6 +6,10 @@ When first launching 7 Bridges, the user is greeted with a blank canvas (where t
 ### Main Toolbar
 From the main toolbar, one can gain access to all of the functions of the graph.
 
+**Clear Button** - Located on the left side of the main toolbar, the Clear button, when tapped, will prompt the user whether they are sure they would like to clear the graph. Choosing "Clear" will remove all existing nodes and edges from the graph's canvas.
+
+**Select Button** - Tapping the Select button will put the app into "Select Mode." Tapping on a node in the canvas will now select that node. Options will be displayed in the properties toolbar, such as the ability to delete all selected nodes (trashcan icon). Selecting two nodes on opposite ends of an edge will select that edge and display options for removing it as well as changing its weight in the properties toolbar.
+
 **Nodes Button** - Tapping the Nodes button will put the app into "Nodes Mode," meaning tapping on the canvas will add a new node to the graph where it was touched.
 
 **Edges Button** - Tapping the Edges button will put the app into "Edges Mode." In Edges mode, tapping two nodes will add a new edge between them. Whether it is directed or undirected depends on the directed edges toggle in the Actions Menu.

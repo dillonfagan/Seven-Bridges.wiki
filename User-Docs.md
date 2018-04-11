@@ -1,9 +1,7 @@
-## Exploring the user interface
-
-### Introduction
+## Introduction
 When first launching 7 Bridges, the user is greeted with a blank canvas (where the graph will be drawn), a toolbar at the top (the main toolbar), and a toolbar at the bottom (the properties toolbar).
 
-### Main Toolbar
+## Main Toolbar
 From the main toolbar, one can gain access to all of the functions of the graph.
 
 **Clear Button** - Located on the left side of the main toolbar, the Clear button, when tapped, will prompt the user whether they are sure they would like to clear the graph. Choosing "Clear" will remove all existing nodes and edges from the graph's canvas.
@@ -14,5 +12,5 @@ From the main toolbar, one can gain access to all of the functions of the graph.
 
 **Edges Button** - Tapping the Edges button will put the app into "Edges Mode." In Edges mode, tapping two nodes will add a new edge between them. Whether it is directed or undirected depends on the directed edges toggle in the Actions Menu.
 
-### Properties Toolbar
+## Properties Toolbar
 The contents of the properties toolbar change to match what is selected in the graph.

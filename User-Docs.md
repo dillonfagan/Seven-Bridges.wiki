@@ -1,6 +1,8 @@
 ## Introduction
 When first launching 7 Bridges, the user is greeted with a blank canvas (where the graph will be drawn), a toolbar at the top (the Main Toolbar), and a toolbar at the bottom (the Properties Toolbar).
 
+![](https://github.com/dillonfagan/Seven-Bridges/blob/master/Screenshots/Canvas.png)
+
 ### Screen Rotation
 If you are using 7 Bridges on an iPad, screen rotation (except upside down) is supported. Just turn your iPad to rotate the orientation. Just keep in mind that nodes and edges already in the graph will not reorient to fit the changed size of the canvas. Some objects may go off screen.
 

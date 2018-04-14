@@ -15,4 +15,6 @@ From the main toolbar, one can gain access to all of the functions of the graph.
 ## Properties Toolbar
 The contents of the properties toolbar change to match what is selected in the graph.
 
+**Edge Weight Controller** - When an edge is selected (which is when only its two end nodes are selected), the Edge Weight Controller will appear on the left of the properties toolbar. It consists of a decrement button (-), a weight indicator, and an increment button (+). Tapping + or - will increment or decrement the weight of the selected edge.
+
 **Delete Button (Trash Icon)** - The Delete button can be found on the right side of the properties toolbar and is enabled whenever at least one node is selected. Tapping on it will delete all selected nodes from the graph and the edges attached to the selected nodes.

@@ -12,6 +12,8 @@ From the Main Toolbar, one can gain access to all of the functions of the graph.
 
 **Edges Button** - Tapping the Edges Button will put the app into "Edges Mode." In Edges mode, tapping two nodes will add a new edge between them. Whether it is directed or undirected depends on the directed edges toggle in the Actions Menu.
 
+**Actions Button** - Tapping the Actions Button will open the Actions Menu. On an iPad, the Actions Menu will appear in a popover. On an iPhone, it will open in a new fullscreen view.
+
 ## Properties Toolbar
 The contents of the Properties Toolbar change to match what is selected in the graph.
 
@@ -20,3 +22,5 @@ The contents of the Properties Toolbar change to match what is selected in the g
 **Remove Edge Button** - The Remove Edge Button appears in the middle of the Properties Toolbar when an edge is selected. Tapping this button will remove the selected edge from the graph.
 
 **Delete Button (Trash Icon)** - The Delete Button can be found on the right side of the Properties Toolbar and is enabled whenever at least one node is selected. Tapping on it will delete all selected nodes from the graph and the edges attached to the selected nodes.
+
+## Actions Menu

@@ -1,6 +1,9 @@
 ## Introduction
 When first launching 7 Bridges, the user is greeted with a blank canvas (where the graph will be drawn), a toolbar at the top (the Main Toolbar), and a toolbar at the bottom (the Properties Toolbar).
 
+### Screen Rotation
+If you are using 7 Bridges on an iPad, screen rotation (except upside down) is supported. Just turn your iPad to rotate the orientation.
+
 ## Main Toolbar
 From the Main Toolbar, one can gain access to all of the functions of the graph.
 

@@ -14,3 +14,5 @@ From the main toolbar, one can gain access to all of the functions of the graph.
 
 ## Properties Toolbar
 The contents of the properties toolbar change to match what is selected in the graph.
+
+**Delete Button (Trash Icon)** - The Delete button can be found on the right side of the properties toolbar and is enabled whenever at least one node is selected. Tapping on it will delete all selected nodes from the graph and the edges attached to the selected nodes.

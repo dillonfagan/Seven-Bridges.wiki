@@ -29,3 +29,6 @@ The contents of the Properties Toolbar change to match what is selected in the g
 **Delete Button (Trash Icon)** - The Delete Button can be found on the right side of the Properties Toolbar and is enabled whenever at least one node is selected. Tapping on it will delete all selected nodes from the graph and the edges attached to the selected nodes.
 
 ## Actions Menu
+The Actions Menu is where options, algorithms, and graph templates can be accessed.
+
+In the Algorithms section of the Actions Menu, the various options may have a number on the right side of cell. This number tells the user how many nodes must be selected in order for the algorithm to run. For example, the shortest path algorithm requires two nodes, since there must be an origin and a destination. If an incorrect number of nodes are selected, the app will notify the user and request they try again.

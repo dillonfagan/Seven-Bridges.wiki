@@ -4,6 +4,8 @@ No additional functionality was added to this `UIResponder` whose only function 
 ## ViewController
 `ViewController` serves as the main view controller for 7 Bridges, containing a `Graph` and two `UIToolbar`s, one at the top (the main toolbar) and one at the bottom (the properties toolbar).
 
+As is standard in MVC, the `ViewController` class is tasked with handling user interactions such as button presses and executing the corresponding methods in the Graph class.
+
 ### Main Toolbar
 The main toolbar contains buttons for clearing the `Graph` and choosing three of its modes: `select`, `nodes`, and `edges`. The final button in the toolbar opens the actions menu.
 

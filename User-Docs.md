@@ -9,6 +9,8 @@ If you are using 7 Bridges on an iPad, screen rotation (except upside down) is s
 ## Main Toolbar
 From the Main Toolbar, one can gain access to all of the functions of the graph.
 
+![](https://github.com/dillonfagan/Seven-Bridges/blob/master/Screenshots/Main%20Toolbar.png)
+
 **Clear Button** - Located on the left side of the Main Toolbar, the Clear Button, when tapped, will prompt the user whether they are sure they would like to clear the graph. Choosing "Clear" will remove all existing nodes and edges from the graph's canvas.
 
 **Select Button** - Tapping the Select Button will put the app into "Select Mode." Tapping on a node in the canvas will now select that node. Options will be displayed in the Properties Toolbar, such as the ability to delete all selected nodes. Selecting two nodes on opposite ends of an edge will select that edge and display options for removing it as well as changing its weight in the Properties Toolbar.

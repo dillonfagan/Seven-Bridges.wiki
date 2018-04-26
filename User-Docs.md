@@ -31,6 +31,6 @@ The contents of the Properties Toolbar change to match what is selected in the g
 ## Actions Menu
 The Actions Menu is where options, algorithms, and graph templates can be accessed.
 
-![](https://github.com/dillonfagan/Seven-Bridges/blob/master/Screenshots/Actions\ Menu.png)
+![](https://github.com/dillonfagan/Seven-Bridges/blob/master/Screenshots/Actions%20Menu.png)
 
 In the Algorithms section of the Actions Menu, the various options may have a number on the right side of cell. This number tells the user how many nodes must be selected in order for the algorithm to run. For example, the shortest path algorithm requires two nodes, since there must be an origin and a destination. If an incorrect number of nodes are selected, the app will notify the user and request they try again.

@@ -22,6 +22,8 @@ From the Main Toolbar, one can gain access to all of the functions of the graph.
 ## Properties Toolbar
 The contents of the Properties Toolbar change to match what is selected in the graph.
 
+![](https://github.com/dillonfagan/Seven-Bridges/blob/master/Screenshots/Selected%20Edge.png)
+
 **Edge Weight Controller** - When an edge is selected (which is when only its two end nodes are selected), the Edge Weight Controller will appear on the left of the Properties Toolbar. It consists of a decrement button (-), a weight indicator, and an increment button (+). Tapping + or - will increment or decrement the weight of the selected edge.
 
 **Remove Edge Button** - The Remove Edge Button appears in the middle of the Properties Toolbar when an edge is selected. Tapping this button will remove the selected edge from the graph.
